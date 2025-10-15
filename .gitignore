@@ -1,0 +1,20 @@
+cat > .gitignore << 'EOF'
+# Android/Gradle build output
+.gradle/
+build/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE files
+.idea/
+*.iml
+
+# OS & logs
+*.log
+.DS_Store
+
+# Keep generated javadocs for the assignment
+# (do NOT ignore app/javadocs)
